@@ -64,6 +64,7 @@ The model was trained for 50 epochs using a merged dataset of RDD2022 and high-r
 ## 👥 Team (AI4ALL Ignite Accelerator)
 Built collaboratively by:
 * **Anthony Zheng**
+* **Carter Braun**
 * **Nebiyeleul Yifru**
 * **Ruvarashe Moyo**
 * **Wesely**
