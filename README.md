@@ -67,7 +67,7 @@ Built collaboratively by:
 * **Carter Braun**
 * **Nebiyeleul Yifru**
 * **Ruvarashe Moyo**
-* **Wesely**
+* **Wesely Maube**
 
 ## 🌐 Live Links
 * **Live Streamlit App:** https://aura-road-detection.streamlit.app/
