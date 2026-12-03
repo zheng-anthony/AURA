@@ -60,3 +60,14 @@ The model was trained for 50 epochs using a merged dataset of RDD2022 and high-r
 1. **Training results and loss curves:** Training classification loss declined sharply before the final mosaic-close phase in epochs 40–50.
 2. **Confusion matrix:** Negative sampling helped the model distinguish road damage from background features such as shadows and manholes.
 3. **F1-score and precision-recall:** The model achieved an F1 score of 0.62 and more than 0.73 mAP@0.5 for D40 potholes.
+
+## 👥 Team (AI4ALL Ignite Accelerator)
+Built collaboratively by:
+* **Anthony Zheng**
+* **Nebiyeleul Yifru**
+* **Ruvarashe Moyo**
+* **Wesely**
+
+## 🌐 Live Links
+* **Live Streamlit App:** https://aura-road-detection.streamlit.app/
+* **Team Portfolio Website:** https://zheng-anthony.github.io/AURA/
